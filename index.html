@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>O'Tella | Taberna de Playa</title>
+
+    <link rel="stylesheet" href="estilos.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- MENÚ DE NAVEGACIÓN -->
+    <header class="navbar">
+
+        
+
+        <nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#carta">Carta</a>
+            <a href="#galeria">Galería</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+
+    </header>
+
+
+    <!-- PORTADA -->
+    <section id="inicio" class="hero">
+
+        <div class="hero-contenido">
+
+            <p class="subtitulo">
+                TABERNA DE PLAYA
+            </p>
+
+            <h1>
+                O'TELLA
+            </h1>
+
+            <p class="descripcion">
+                Sabores del mar, productos frescos
+                y ambiente de playa.
+            </p>
+
+            <div class="botones">
+
+                <a href="carta.html" class="boton">
+                   Ver nuestra carta
+                </a>
+
+                <a href="tel:+34986682770" class="boton boton-secundario">
+                    Reservar mesa
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- PRESENTACIÓN -->
+    <section class="presentacion">
+
+        <p class="etiqueta">
+            BIENVENIDOS
+        </p>
+
+        <h2>
+            Una taberna junto al mar
+        </h2>
+
+        <p>
+            En O'Tella disfrutamos de la cocina, del producto
+            y de esos momentos que se comparten alrededor de
+            una buena mesa.
+        </p>
+
+    </section>
+
+
+    <!-- CARTA -->
+    <section id="carta" class="seccion">
+
+        <p class="etiqueta">
+            DESCUBRE
+        </p>
+
+        <h2>
+            Nuestra carta
+        </h2>
+
+        <p>
+            Consulta todos nuestros platos y precios.
+        </p>
+
+        <div class="botones botones-carta">
+
+          <a href="carta.html" class="boton">
+             Ver carta
+          </a>
+
+          <a href="alergenos.html" class="boton boton-secundario">
+             Carta de alérgenos
+          </a> 
+
+        </div>
+
+    </section>
+
+
+    <!-- GALERÍA -->
+
+<section id="galeria" class="section galeria">
+
+    <div class="presentacion">
+    <p class="etiqueta">O'TELLA</p>
+    <h2>Nuestra galería</h2>
+</div>
+
+   <div class="galeria-categorias">
+
+    <div class="categoria-galeria" style="background-image: url('raxo.jpg')">
+    <h3>Nuestros platos</h3>
+    <a href="#" class="boton-galeria" data-galeria="platos">Ver galería</a>
+</div>
+
+<div class="categoria-galeria" style="background-image: url('palmera.jpg');">
+    <h3>Nuestro ambiente</h3>
+    <a href="#" class="boton-galeria" data-galeria="ambiente">Ver galería</a>
+</div>
+
+    <div class="categoria-galeria" style="background-image: url('mojito.jpg');">
+        <h3>O'Tella · Mar · Experiencias</h3>
+        <a href="#" class="boton-galeria" data-galeria="experiencias">Ver galería</a>
+    </div>
+
+</div>
+</section>
+
+    <!-- HORARIO -->
+    <section class="horario">
+
+        <p class="etiqueta">
+            VEN A VISITARNOS
+        </p>
+
+        <h2>
+            Horario
+        </h2>
+
+        <p>
+            Todos los días
+        </p>
+
+        <strong>
+            12:00 — 00:00
+        </strong>
+
+    </section>
+
+
+    <!-- CONTACTO -->
+    <section id="contacto" class="contacto">
+
+        <h2>
+            O'TELLA
+        </h2>
+
+        <p>
+            Taberna de Playa
+        </p>
+
+        <div class="contacto-datos">
+
+           <a href="tel:+34986682770">
+               <span class="icono-contacto">
+                    <i class="fa-solid fa-phone"></i>
+               </span>
+                   <span>+34 986 682 770</span>
+             </a>
+
+             <a href="https://www.google.com/maps/search/?api=1&query=O%27Tella+Taberna+de+Playa"
+             target="_blank">
+               <span class="icono-contacto">
+                 <i class="fa-solid fa-location-dot"></i>
+               </span>
+                   <span>Cómo llegar</span>
+             </a>
+
+            <a
+               href="https://www.instagram.com/o_tella_taberna_de_playa/"
+                target="_blank">
+              <span class="icono-contacto">
+                   <i class="fa-brands fa-instagram"></i>
+                   </span>
+              <span>Instagram</span>
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- PIE -->
+    <footer>
+
+        <p>
+            © 2026 O'Tella · Taberna de Playa
+        </p>
+
+        <a href="alergenos.html">
+            Información sobre alérgenos
+        </a>
+
+    </footer>
+    
+    <!-- VENTANA GALERÍA -->
+<div id="galeria-modal" class="galeria-modal">
+
+    <button id="cerrar-galeria" class="cerrar-galeria">×</button>
+
+    <button id="anterior-galeria" class="flecha-galeria">‹</button>
+
+    <div class="galeria-contenido">
+        <img id="galeria-imagen" src="" alt="">
+        <video id="galeria-video" controls autoplay muted loop></video>
+    </div>
+
+    <button id="siguiente-galeria" class="flecha-galeria">›</button>
+
+</div>
+
+<script src="galeria.js"></script>
+
+</body>
+
+</html>
